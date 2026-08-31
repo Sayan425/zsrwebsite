@@ -75,7 +75,7 @@
         message || '(no message entered)'
       ];
       var body = lines.join('\n');
-      var mailto = 'mailto:info@canzaimmigration.com'
+      var mailto = 'mailto:zinni@zsrimmigration.com'
         + '?subject=' + encodeURIComponent(subject)
         + '&body=' + encodeURIComponent(body);
       window.location.href = mailto;
